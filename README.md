@@ -12,3 +12,7 @@ VibeLab 提交测试工程：**Unity 导出工程用例（第 5 个）**。
 ## 本机终验
 
 `gradle :launcher:assembleRelease` → `BUILD SUCCESSFUL`，日志含 `> Task :unityLibrary:buildIl2Cpp SKIPPED`；APK 内 `libil2cpp.so` 的 SHA-256 与 `jniLibs` 预编译产物一致，LOAD 段对齐 0x4000。
+
+## 版本变更
+
+- v1.1 / versionCode 2：同一仓库的第二个 commit，用于 VibeLab「版本更新」用例；构建行为与首版一致
